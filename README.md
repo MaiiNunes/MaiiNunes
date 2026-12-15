@@ -3,10 +3,9 @@
 <div align="center">  
   <br>
   Estou em transição de carreira para a área de tecnologia e, atualmente, estou direcionando meus estudos para Engenharia de Dados. Tenho me dedicado a aprender novas linguagens, conceitos e ferramentas, buscando desenvolver habilidades que me ajudem a construir soluções e colocar meus conhecimentos em prática. Meu objetivo é conquistar minha primeira oportunidade na área de TI, adquirir experiência e continuar crescendo profissionalmente.
-  <br> --------------------------------------------------------------------------------------------------------------------------------------
+  <br> _________________________________________________________________
 
-  Hii, I'm Mey
-  <br>
+<h3 align="center"> Hii, I'm Mey</h3>
   I'm currently transitioning into the tech industry, with a focus on Data Engineering. I've been dedicating my time to learning new programming languages, concepts, and tools while developing skills that will help me build solutions and put my knowledge into practice. My goal is to land my first opportunity in the tech industry, gain experience, and continue growing professionally.
 </div>
   
